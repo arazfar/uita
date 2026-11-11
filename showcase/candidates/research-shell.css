@@ -533,6 +533,36 @@ body {
   background: #142027cc;
   backdrop-filter: blur(8px);
 }
+#arena-link {
+  position: fixed;
+  top: 14px;
+  right: 136px;
+  z-index: 13;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid #2a3b44;
+  background: #142027cc;
+  backdrop-filter: blur(8px);
+  color: #e8f1f4;
+  font:
+    600 12px/1 Inter,
+    system-ui,
+    sans-serif;
+  text-decoration: none;
+}
+#arena-link:hover {
+  border-color: #2fa3c9;
+}
+#arena-link:focus-visible {
+  outline: 2px solid #2fa3c9;
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  #arena-link {
+    top: 56px;
+    right: 16px;
+  }
+}
 .view-controls {
   position: fixed;
   right: 16px;
