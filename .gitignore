@@ -34,3 +34,6 @@ showcase/candidates/audio/
 
 # React trace island, built from frontend/ for the static showcase
 showcase/candidates/trace-assets/
+
+# Separately hosted pitch deck (own git repo, tarball snapshots)
+sites/
