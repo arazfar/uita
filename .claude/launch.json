@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": [
+        "run",
+        "--cwd",
+        "web",
+        "dev"
+      ],
+      "port": 5174,
+      "autoPort": false
+    },
+    {
+      "name": "showcase",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "UITA_ACCESS_MODE=public_demo",
+        "PORT=5190",
+        "node",
+        "showcase/server.mjs"
+      ],
+      "port": 5190,
+      "autoPort": false
+    }
+  ]
+}
